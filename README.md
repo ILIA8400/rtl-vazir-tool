@@ -2,7 +2,6 @@
 
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](#installation)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **A cross-platform Python utility that converts Persian Word and PowerPoint documents to right-to-left (RTL) layout and applies a font of your choice, such as Vazir or Vazirmatn — without requiring Microsoft Office.**
 
@@ -207,7 +206,7 @@ The tool changes document formatting metadata; it does not translate the documen
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+No open-source license is currently provided for this project. All rights are reserved by the copyright holder.
 
 ---
 
@@ -412,6 +411,6 @@ python test_files/make_samples.py
 
 ## مجوز
 
-این پروژه تحت مجوز [MIT](LICENSE) منتشر شده است.
+در حال حاضر مجوز متن‌باز برای این پروژه ارائه نشده است و تمامی حقوق برای صاحب اثر محفوظ است.
 
 </div>
